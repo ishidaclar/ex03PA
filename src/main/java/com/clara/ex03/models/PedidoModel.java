@@ -12,8 +12,10 @@ public class PedidoModel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    @Column(name="Data do pedido")
     private LocalDateTime data;
     private BigDecimal valorTotal;
+    @Column(name="Status do pedido")
     private String status;
 
     public PedidoModel(){}
